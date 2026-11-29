@@ -50,4 +50,4 @@ Fiquei responsável pela página de status, pela verificação da imagem publica
 
 ### Aluno B - Rafael
 
-A completar pelo aluno B.
+Fiquei responsável por configurar as branches e os pull requests, além de baixar e testar o projeto desde o início. Também criei e enviei o Dockerfile ao repositório, realizei a quebra proposital do código para testar o pipeline e configurei a publicação das imagens Docker, publicando a v1 e simulando uma falha na v2.
